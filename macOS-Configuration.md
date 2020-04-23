@@ -9,4 +9,4 @@ Use this file to configure automatic updates on your macOS devices by deploying 
 
 **Settings have been tested on:**
 * macOS 10.5.4 (Catalina)
-* Microsoft AutoUPdates 4.22
+* Microsoft AutoUpdates 4.22
