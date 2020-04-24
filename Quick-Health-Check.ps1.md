@@ -1,5 +1,7 @@
 A health check script that gives a very high level view of issues with MECM and can send the critical data to a MS Teams Channel via webhook connector. It also displays a little more information to the console if you don't want to use it as scheduled task.
 
+**NOTE:** If a deployment doesn't meet the compliance threshold percentage (`$SUMinCompliance`), but also does not meet the minimum compliance schedule (`$SUComplianceSched`), the details will not display in the Teams message.  This is to help keep the information as relevant as possible.  All of the deployments are shown in the powershell console.  Negative values show the number of days until the compliance window.
+
 ## Variables
 * `$TeamsChannelWebhook` defines the channel to send the message to
 * `$SUMinCompliance` defines the minimum compliance percentage
@@ -12,9 +14,7 @@ A health check script that gives a very high level view of issues with MECM and 
 
 ## Setup
 * RunAs Account - If you're going to schedule this to run as a recurring task, the service account used will need at least Read-Only Analyst access to the entire scope.  
-* [ (Set up incoming Webhook (MS Docs) ]( https://docs.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/add-incoming-webhook )
-
-## What it looks like
+* [ Set up incoming Webhook (MS Docs) ]( https://docs.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/add-incoming-webhook )
 
 **Teams in Dark Mode**
 
