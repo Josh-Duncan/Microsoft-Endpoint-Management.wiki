@@ -8,3 +8,7 @@ A health check script that gives a very high level view of issues with MECM and 
 * `$SUComplianceSched` how far past the deadline should the compliance failure be displayed
 * `$MessageTitle` what do you want the message to be called
 * `$ScriptDebug` pretty strait forward
+
+## Setup
+* Service Account
+* [https://docs.microsoft.com/en-us/microsoftteams/platform/webhooks-and-connectors/how-to/add-incoming-webhook](Set up incoming Webhook (MS Docs))
