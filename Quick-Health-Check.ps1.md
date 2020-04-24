@@ -1,6 +1,6 @@
-A health check script that gives a very high level view of issues with MECM and can send the data to a MS Teams Channel via webhook connector.
+A health check script that gives a very high level view of issues with MECM and can send the critical data to a MS Teams Channel via webhook connector. It also displays a little more information to the console if you don't want to use it as scheduled task.
 
-This script is currently being developed.
+**_This script is currently being developed and is not yet available_**
 
 ## Variables
 * `$TeamsChannelWebhook` defines the channel to send the message to
