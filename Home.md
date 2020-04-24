@@ -3,7 +3,8 @@ Welcome to the MEM_MECM wiki!
 
 
 # MECM Management
-* Update Deployment Collections.ps1
+* [Update Deployment Collections.ps1](https://github.com/Josh-Duncan/MEM_MECM/wiki/Update-Deployment-Collections.ps1)
+* Daily Health Check.ps1 - Coming Soon
 
 # macOS Configuration
 * [com.apple.SoftwareUpdate.plist](https://github.com/Josh-Duncan/MEM_MECM/wiki/macOS-Configuration#comapplesoftwareupdateplist)
