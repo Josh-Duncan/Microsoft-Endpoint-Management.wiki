@@ -10,3 +10,9 @@ Use this file to configure automatic updates on your macOS devices by deploying 
 **Settings have been tested on:**
 * macOS 10.5.4 (Catalina)
 * Microsoft AutoUpdates 4.22
+
+## com.apple.loginwindow.plist
+Display a message on the computer logon screen.
+
+**Settings have been tested on:**
+* macOS 10.5.4 (Catalina)
