@@ -7,4 +7,8 @@ Update the script with your key, upload it as a PowerShell script to the Microso
 
 ## Setup
 
-> Pending Update
+* Run script using the logged on credentials: No
+* Enforce script signature check: No
+* Run script in 64bit PowerShell Host: No
+
+![](https://raw.githubusercontent.com/wiki/Josh-Duncan/MEM_MECM/MEM%20Management/Activate_Win10_MAK-settings.png)
