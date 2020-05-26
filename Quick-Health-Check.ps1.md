@@ -2,6 +2,13 @@ A health check script that gives a very high level view of issues with MECM and 
 
 **NOTE:** If a deployment doesn't meet the compliance threshold percentage (`$SUMinCompliance`), but also does not meet the minimum compliance schedule (`$SUComplianceSched`), the details will not display in the Teams message.  This is to help keep the information as relevant as possible.  All of the deployments are shown in the powershell console.  Negative values show the number of days until the compliance window.
 
+## Monitored Functionality
+* Active Alerts
+* Configuration Manager Updates
+* Software Update Point Sync Status
+* Software Update Deployment summarization
+* Client Health
+
 ## Variables
 * `$TeamsChannelWebhook` defines the channel to send the message to
 * `$SUMinCompliance` defines the minimum compliance percentage
@@ -11,6 +18,13 @@ A health check script that gives a very high level view of issues with MECM and 
 * `$ScriptDebug` pretty straight forward.  Debug output in 
 * `$SiteCode` the site code of your primary site.  This is required if you're going to run on a schedule.
 * `$ProviderMachineName` the name of your primary site server.  This is required if you're going to run on a schedule.
+* `$SUPSyncSChedule` how many days is allowed to pass before the script calls out a last sync time error.  Default value is 2
+
+## Data Lists and Arrays
+* `$SupportedOSs` provide the list of supported operating systems
+* `$IgnoreDevices` ignore the devices that cannot have a compliance state
+* `$CMErrorTranslation` some of the alerts have terrible alert names and this gives the ability to force them to be better
+* `$CMErrorParam1` some of the alerts have better information in the first error param
 
 ## Setup
 * RunAs Account - If you're going to schedule this to run as a recurring task, the service account used will need at least Read-Only Analyst access to the entire scope.  
