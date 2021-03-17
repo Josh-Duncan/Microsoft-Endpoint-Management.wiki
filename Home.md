@@ -3,6 +3,7 @@ Welcome to the MEM_MECM wiki!
 
 
 ## Microsoft Endpoint Configuration Manager (MECM aka SCCM)
+* [CreateBoundaries_ByList.ps1](https://github.com/Josh-Duncan/Microsoft-Endpoint-Management/wiki/CreateBoundaries_ByList.ps1)
 * [Update Deployment Collections.ps1](https://github.com/Josh-Duncan/MEM_MECM/wiki/Update-Deployment-Collections.ps1)
 * [Quick Health Check.ps1](https://github.com/Josh-Duncan/MEM_MECM/wiki/Quick-Health-Check.ps1)
 
